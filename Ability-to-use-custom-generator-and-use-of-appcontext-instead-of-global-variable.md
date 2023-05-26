@@ -76,3 +76,18 @@ with app.app_context():
 from flask import current_app
 current_app.Climate_Tech_Handbook
 ```
+
+
+Proof of testing after change:
+
+![image](https://github.com/climate-tech-handbook/data-magic/assets/16798480/5133111c-4e67-4a86-99b0-99555789964e)
+
+![image](https://github.com/climate-tech-handbook/data-magic/assets/16798480/50917684-b9c3-44f0-9c08-3a4a4e2e1206)
+
+![image](https://github.com/climate-tech-handbook/data-magic/assets/16798480/add8eabc-9680-4bd8-9b1c-cbb67b46729c)
+
+![image](https://github.com/climate-tech-handbook/data-magic/assets/16798480/d87621f3-6ec2-400f-870b-6caf062a0d2d)
+
+
+
+
