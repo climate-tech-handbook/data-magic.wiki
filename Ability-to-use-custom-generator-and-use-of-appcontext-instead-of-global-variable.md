@@ -1,8 +1,8 @@
-Ability to use of generator
+### Ability to use of generator
 
 API’s are enhanced with ability to use existing generator or create new generator
 
-Before this change - each api relied on parameters such as yml_files, csv_files, template_mds, output_dir
+Before this change - each api relied on parameters such as yml_files, csv_files, template_mds, output_dir from API request
 
 instead of specifying this every request - common set of inputs are stored in app/utils/generator.json file in the project
 
@@ -22,7 +22,7 @@ instead of specifying this every request - common set of inputs are stored in ap
         }
 ```
 
-so instead of explicitly giving the params in request generator_id can be specified and matching params are fetched from file
+so instead of explicitly giving the params in request, only generator_id can be specified and the matching params are fetched from file
 
 suppose the json file doesn’t have set of inputs you need in this case if generator_data is specified in request it will add new entry to json file as well as use that for processing
 
@@ -58,10 +58,12 @@ data = res.read()
 print(data.decode("utf-8"))
 ```
 
-Scope for improvement:
+**Scope for improvement:**
 
 As of now there is no built in logic to avoid duplicate entries in file so file can have same set of parameters with different generator_id, this will be mitigated when the logic is moved to database/ persistent storage.
 
-Use app_context to create Climate_Tech_Handbook
+***
+
+### Use app_context to create Climate_Tech_Handbook
 
 use app context instead of global variable
