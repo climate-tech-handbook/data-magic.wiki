@@ -1,4 +1,4 @@
-### Ability to use of generator
+### Ability to make use of custom generator or create new generator
 
 API’s are enhanced with ability to use existing generator or create new generator
 
@@ -67,3 +67,12 @@ As of now there is no built in logic to avoid duplicate entries in file so file 
 ### Use app_context to create Climate_Tech_Handbook
 
 use app context instead of global variable
+```python
+#set Climate_Tech_Handbook in current_app
+#current_app is the global variable provided by flask
+with app.app_context():
+    current_app.Climate_Tech_Handbook= create_generator(yml_files, csv_files, template_mds, output_dir)
+#to access global variable
+from flask import current_app
+current_app.Climate_Tech_Handbook
+```
