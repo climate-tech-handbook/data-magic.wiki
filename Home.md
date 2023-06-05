@@ -1,1 +1,1 @@
-Welcome to the data-magic wiki!
+* Wes's RSS to JSON consolidator [repo here](https://github.com/bigolboyyo/rss-functions)
