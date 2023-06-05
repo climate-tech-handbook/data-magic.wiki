@@ -1,1 +1,1 @@
-* Wes's RSS to JSON consolidator | [Demo here](https://rss-functions.vercel.app/api/climateTechRSS/) [repo here](https://github.com/bigolboyyo/rss-functions)
+* Wes's RSS to JSON consolidator - [Demo here](https://rss-functions.vercel.app/api/climateTechRSS/) | [repo here](https://github.com/bigolboyyo/rss-functions)
