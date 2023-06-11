@@ -6,6 +6,8 @@
 4. Use the `create_output()` method to generate content for a specific topic using the prompts, templates, and configurations provided.
 5. Use the `write_output()` method to save the generated content to a file.
 
+When running the ContentGenerator Class you will need to use an OpenAI API key, refer to the readme for how to do this
+
 ## Example
 
 ```python
